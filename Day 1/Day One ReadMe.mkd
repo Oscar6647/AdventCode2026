@@ -1,0 +1,88 @@
+## 🧩 Solution Breakdown Structure
+
+### Day 1 — Dusty Shed
+
+**Problem:** <br> 
+#### Part One:
+Find from a list of ids the 3 most repeated ids. Multiply them to find the secret ID needed.  
+#### Part Two:
+Using the same list now find the 3 least repeated ids. Multiply them to find the secret ID needed.
+
+**Approach:**
+
+**Part One:**
+When I first opened the problem I noticed that the story detailed that the elfs found the key combination
+by grabbing the first, second and third ids most repeated. My insinct told me in that momment that the way to solve this puzzle 
+was by making a simple program to just count how many times the ids repeated amongst themselves. But when I further inspected the input 
+provided I saw that it wasnt a simple list but instead a huge page containing multiple ids. So inmedietly the simple idea got thrown out.<br>
+
+However the core idea stuck with me so instead i passed the huge list into a txt file and decided that since i will be using python to first things 
+to do is to be able to read said file, the next thing is to find something that can be able to detect the mode in that list and subsequently i setted 3 goals
+one is to find the number one most repeated id, second the second most, and of course third the third most. And the final task to do was to just multiply each of them. <br>
+
+Once i laid my skeleton in my own words i noticed that the most convienient way was to use a dictionary the reason is that because its a problem where i need to check 
+for things like repetition it was the right coding structure to use.
+
+With that in mind i started coding my solution, i created a global list for the list of ids because i wanted it to remain constant without needing it to change between
+methods and because all the program was gonna use it. Like my original plan i developed a simple read text method for the list of ids i copy pasted. <br>
+Next I created a method for the dictionary and setted the sorting of the values in descent so that in a cheap and easier way we can just truncate it to the 3 starting ids
+we needed for the problem
+Finally I developed a function that recieves said top 3 most repeated list and multiplies each other. Returning the result which is the id needed.
+
+**Part Two:**
+
+For the second part, I realized that the underlying problem hadn't actually changed. We were still looking for IDs based on their frequency; the only difference was that now we needed the three least repeated ones instead of the three most repeated.
+
+Rather than developing an entirely new solution, I decided to reuse the logic from Part One.
+
+Initially, I had truncated the sorted dictionary results to only retain the three most frequent IDs. However, I realized that by preserving the entire sorted list, I could obtain both answers without changing the frequency-counting logic.
+
+Since the list was already sorted in descending order, I could simply retrieve the first three elements for Part One and the last three for Part Two.
+
+The multiplication function also remained unchanged because it already accepted a list of IDs.
+
+This allowed me to solve both parts using the same underlying implementation, avoiding duplicated logic and making the solution easier to maintain.
+
+**Implementation:**
+
+- Input processing: Text File -> List of IDs
+- Data structures: Lists and Dictionaries
+- Algorithm: Frequency Counting and Sorting
+- Key operations: Dictionary lookup, frequency increment, sorting, slicing, multiplication
+
+**Challenges & Learnings:**
+
+I had some errors when i was processing the numbers in the txt to list function and created a moment where the ids where being split character by character. Thus
+creating a very strange list with the most character being for example a break or space. And things like the number five and two as the other most repeated. I then checked
+my logic and saw that i had forget to delete the f.read which was causing the method to read the line then read again but this time it took it more seriously
+
+**Complexity Analysis:**
+
+- Time Complexity: O(n + k log k)
+- Space Complexity: O(k) <br>
+where:<br>
+n = total number of IDs.
+k = number of unique IDs.
+
+**Results:**
+
+| Part | Answer | Status |
+|---|---|---|
+| Part 1 | <details><summary>🔒 Answer </summary> 165807936</details>| ⭐ |
+| Part 2 | <details><summary>🔒 Answer </summary> 302342992</details> | ⭐ |
+
+**Key Takeaway:**
+
+Moral of the Story: Check that you dont do double reads of lines in files and also dont forget to convert types to the proper ones. I forgot that last part and i felt like
+a newbie xd [Its ok I just laughed at that mistake]
+
+---
+
+### 🎧  What I Listened to While Solving
+
+<p align="center">
+  <a href="https://open.spotify.com/playlist/42A5z30ZcMsHHkiZl3yGSM">
+    <img src="https://img.shields.io/badge/Listen%20on%20Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Playlist"/>
+  </a>
+</p>
+
