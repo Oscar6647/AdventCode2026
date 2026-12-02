@@ -22,7 +22,7 @@ AdventOfCode/
 | Day | Challenge | Part 1 | Part 2 | Main Concepts |
 |:---:|---|:---:|:---:|---|
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | Lists, Dictionaries |
-| 02 | [Challenge Name](https://adventofcode.com/YEAR/day/2) | ⬜ | ⬜ | |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) |  ⭐ | ⭐ | Circular Arrays, Modular Arithmetic, Dictionaries, Frequency Counting, Greedy Algorithms |
 | 03 | [Challenge Name](https://adventofcode.com/YEAR/day/3) | ⬜ | ⬜ | |
 | 04 | [Challenge Name](https://adventofcode.com/YEAR/day/4) | ⬜ | ⬜ | |
 | 05 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
@@ -33,19 +33,6 @@ AdventOfCode/
 | 10 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
 | 11 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
 | 12 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 13 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 14 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 15 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 16 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 17 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 18 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 19 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 20 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 21 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 22 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 23 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 24 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
-| 25 | [Challenge Name](https://adventofcode.com/YEAR/day/5) | ⬜ | ⬜ | |
 
 ⭐ Completed · ⬜ Pending
 
