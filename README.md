@@ -11,7 +11,6 @@ AdventOfCode/
 │
 ├── DayXX/
 │   ├── Solution Breakdown Structure
-│   ├── input_day_xx.txt
 │   └── dayxx.py
 │
 └── README.md
